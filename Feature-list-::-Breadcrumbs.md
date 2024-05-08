@@ -1,6 +1,4 @@
-Welcome to the Jo_Bar wiki!
-
-Features:
+Feature list :: Breadcrumbs
 
 A core feature is the breadcrumb system. Players collect breadcrumbs (keywords) that they use in dialogue. 
 The following needs to be implemented in order to have the breadcrumb system to work:
